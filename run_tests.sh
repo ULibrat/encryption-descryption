@@ -1,7 +1,4 @@
-#!/bin/bash
-# Runs every tests/input/*.txt through the program and compares
-# the output with the file of the same name in tests/expected/.
-# Usage: ./run_tests.sh
+
 
 pass=0
 fail=0
