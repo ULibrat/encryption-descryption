@@ -2,8 +2,8 @@
 
 **Author:** <Tagaev Uluk> | **Group:** <Sca-25C>
 
-- Presentation: [<link to slides>](https://docs.google.com/presentation/d/1F39RJRnbz86EV7NueFGwEuu5cvw-K_rp/edit?usp=sharing&ouid=112485997016080504210&rtpof=true&sd=true)
-- Video demo: [<link to video>](https://rutube.ru/video/private/fb660ecea01868e3a13a31b4abef21de/?p=stnJ9jmMUJ79oBU2-6YAMA)
+- Presentation: https://docs.google.com/presentation/d/1F39RJRnbz86EV7NueFGwEuu5cvw-K_rp/edit?usp=sharing&ouid=112485997016080504210&rtpof=true&sd=true
+- Video demo: https://rutube.ru/video/private/fb660ecea01868e3a13a31b4abef21de/?p=stnJ9jmMUJ79oBU2-6YAMA
 
 ## Overview
 
