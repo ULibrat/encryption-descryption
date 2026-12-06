@@ -1,0 +1,24 @@
+
+=== String Encryption/Decryption ===
+1. Caesar cipher
+2. Vigenere cipher
+0. Exit
+Choose algorithm: Invalid choice. Try again.
+
+=== String Encryption/Decryption ===
+1. Caesar cipher
+2. Vigenere cipher
+0. Exit
+Choose algorithm: Mode (1 - encrypt, 2 - decrypt): Invalid mode. Try again.
+
+=== String Encryption/Decryption ===
+1. Caesar cipher
+2. Vigenere cipher
+0. Exit
+Choose algorithm: Mode (1 - encrypt, 2 - decrypt): Enter text: Enter key (integer): Result: b
+
+=== String Encryption/Decryption ===
+1. Caesar cipher
+2. Vigenere cipher
+0. Exit
+Choose algorithm: Goodbye!

@@ -1,0 +1,12 @@
+
+=== String Encryption/Decryption ===
+1. Caesar cipher
+2. Vigenere cipher
+0. Exit
+Choose algorithm: Mode (1 - encrypt, 2 - decrypt): Enter text: Enter key (word): Result: ATTACKATDAWN
+
+=== String Encryption/Decryption ===
+1. Caesar cipher
+2. Vigenere cipher
+0. Exit
+Choose algorithm: Goodbye!
