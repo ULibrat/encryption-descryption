@@ -86,11 +86,7 @@ public class Main {
         return vigenere(text, key, false);
     }
 
-    // ======================================================
-    // 5. INPUT VALIDATION
-    // ======================================================
 
-    // Checks that the string is an integer like "5" or "-12"
     public static boolean isNumber(String s) {
         if (s.length() == 0 || s.length() > 9) {
             return false;
@@ -111,9 +107,7 @@ public class Main {
         return true;
     }
 
-    // ======================================================
-    // 6. USER INTERFACE
-    // ======================================================
+
 
     public static void printMenu() {
         System.out.println();
@@ -124,7 +118,7 @@ public class Main {
         System.out.print("Choose algorithm: ");
     }
 
-    // Asks for the mode. Returns 1 (encrypt), 2 (decrypt) or 0 (wrong input)
+
     public static int readMode(Scanner in) {
         System.out.print("Mode (1 - encrypt, 2 - decrypt): ");
         String line = in.nextLine().trim();
@@ -137,7 +131,6 @@ public class Main {
         return 0;
     }
 
-    // Full scenario for the Caesar cipher
     public static void runCaesar(Scanner in, int mode) {
         System.out.print("Enter text: ");
         String text = in.nextLine();
@@ -159,7 +152,7 @@ public class Main {
         System.out.println("Result: " + result);
     }
 
-    // Full scenario for the Vigenere cipher
+
     public static void runVigenere(Scanner in, int mode) {
         System.out.print("Enter text: ");
         String text = in.nextLine();
@@ -180,9 +173,7 @@ public class Main {
         System.out.println("Result: " + result);
     }
 
-    // ======================================================
-    // 7. MAIN
-    // ======================================================
+
 
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);
@@ -190,7 +181,7 @@ public class Main {
         while (true) {
             printMenu();
             if (!in.hasNextLine()) {
-                break; // input ended
+                break; 
             }
             String choice = in.nextLine().trim();
 
